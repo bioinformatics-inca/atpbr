@@ -33,7 +33,7 @@ body {
 
 @font-face {
     font-family: 'Margin';
-    src: url('assets/margin.woff2') format('woff2');
+    src: url('../margin.woff2') format('woff2');
 }
 
 .dobra {
@@ -105,8 +105,8 @@ img {
     width: 100%;
     height: 80vh;
     opacity: 0.2;
-    background-image: url('./assets/ruido.webp');
-    /* background-image: url('assets/ruidoanimado.gif');
+    background-image: url('../ruido.webp');
+    /* background-image: url('../ruidoanimado.gif');
     background-size: 100px;
     background-repeat: repeat; */
     overflow: hidden;
@@ -218,7 +218,7 @@ img {
     width: 100%;
     height: 100%;
     opacity: 0.3;
-    background-image: url('assets/ruido.webp');
+    background-image: url('../ruido.webp');
     background-repeat: repeat;
     overflow: hidden;
     top: 0;
@@ -385,7 +385,7 @@ img {
     inset: 0;
     width: 400px;
     /* ocupa a col inteira */
-    background-image: url('./assets/icon-atpbr.webp');
+    background-image: url('../icon-atpbr.webp');
     background-size: cover;
     background-repeat: no-repeat;
     transform: rotate(180deg);
@@ -525,13 +525,13 @@ img {
 }
 
 .img-card:nth-child(1) {
-    background-image: url('./assets/card-1.webp');
+    background-image: url('../card-1.webp');
     border-radius: 9rem 0 4rem 4rem;
     overflow: hidden;
 }
 
 .img-card:nth-child(1)::before {
-    background-image: url('./assets/icon-atpbr.webp');
+    background-image: url('../icon-atpbr.webp');
     background-size: contain;
     background-repeat: no-repeat;
     content: "";
@@ -546,13 +546,13 @@ img {
 }
 
 .img-card:nth-child(2) {
-    background-image: url('./assets/card-2.webp');
+    background-image: url('../card-2.webp');
     border-radius: 4rem 4rem 4rem 9rem;
     overflow: hidden;
 }
 
 .img-card:nth-child(2)::before {
-    background-image: url('./assets/icon-atpbr.webp');
+    background-image: url('../icon-atpbr.webp');
     background-size: contain;
     background-repeat: no-repeat;
     content: "";
@@ -787,7 +787,7 @@ img {
     position: absolute;
     inset: 0;
     opacity: 0.2;
-    background-image: url('./assets/ruido.webp');
+    background-image: url('../ruido.webp');
     background-repeat: repeat;
     pointer-events: none;
     z-index: 0;
